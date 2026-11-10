@@ -6,6 +6,7 @@ import static app.morphe.extension.shared.settings.Setting.parentNot;
 
 import app.morphe.extension.shared.Logger;
 
+
 /**
  * Settings shared across multiple apps.
  * <p>
